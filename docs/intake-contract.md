@@ -48,4 +48,4 @@ Promotion uses a single resolved incoming candidate per business key in a write.
 
 ## Acceptance evidence
 
-The fixture sequence should cover clean input, blocked rows, in-batch duplicates and conflicts, higher revisions, same-revision conflicts, stale input, and replay. Offline checks can exercise a test-only interpretation of the contract. Snowflake loading, transactional review, and SQL writes need separate verification.
+The [fixture walkthrough](../fixtures/intake/README.md) covers clean input, blocked rows, in-batch duplicates and conflicts, higher revisions, same-revision conflicts, stale input, and replay. The offline check exercises the fixture expectations against a test-only interpretation of the contract. Snowflake loading, transactional review, and SQL writes need separate verification.

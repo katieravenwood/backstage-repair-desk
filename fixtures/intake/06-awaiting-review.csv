@@ -1,0 +1,2 @@
+source_system,source_incident_id,source_revision,reported_at_utc,asset_code,venue_code,summary,details
+DESK_CSV,RD-107,1,2026-12-01T22:06:00Z,ASSET-MIC-02,VEN-RIVET,Spare microphone clip is loose,

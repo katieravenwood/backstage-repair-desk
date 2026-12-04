@@ -1,0 +1,5 @@
+source_system,source_incident_id,source_revision,reported_at_utc,asset_code,venue_code,summary,details
+DESK_CSV,RD-101,2,2026-12-01T22:00:00Z,ASSET-DI-01,VEN-ORBIT,Direct box loses phantom power,Verified at the input.
+DESK_CSV,RD-105,1,2026-12-01T22:04:00Z,ASSET-MIC-02,VEN-ORBIT,Microphone crackles,"Swapped cable.
+Crackle persisted."
+DESK_CSV,RD-106,1,2026-02-30T22:05:00Z,ASSET-MIC-02,VEN-ORBIT,Spare microphone unavailable,

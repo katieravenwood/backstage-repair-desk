@@ -1,0 +1,3 @@
+source_system,source_incident_id,source_revision,reported_at_utc,asset_code,venue_code,summary,details
+DESK_CSV,RD-101,2,2026-12-01T22:00:00Z,ASSET-DI-01,VEN-ORBIT,Direct box loses phantom power,Verified at the input.
+DESK_CSV,RD-104,2,2026-12-01T22:03:00Z,ASSET-LT-03,VEN-RIVET,Apron light goes dark,Observed at full output.

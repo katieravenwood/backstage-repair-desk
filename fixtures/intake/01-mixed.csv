@@ -1,0 +1,12 @@
+source_system,source_incident_id,source_revision,reported_at_utc,asset_code,venue_code,summary,details
+DESK_CSV,RD-101,1,2026-12-01T22:00:00Z,ASSET-DI-01,VEN-ORBIT,Direct box drops signal,"Drops on the ""pad"" switch, intermittently."
+desk_csv,rd-101,1,2026-12-01T22:00:00Z,asset-di-01,ven-orbit,Direct box drops signal,"Drops on the ""pad"" switch, intermittently."
+DESK_CSV,RD-102,1,2026-12-01T22:01:00Z,,VEN-ORBIT,Asset tag missing,
+DESK_CSV,RD-103,1,2026-12-01T22:02:00Z,ASSET-NOPE,VEN-NOPE,No matching reference codes,
+DESK_CSV,RD-104,1,2026-12-01T22:03:00Z,ASSET-LT-03,VEN-RIVET,Apron light flickers,
+DESK_CSV,RD-104,2,2026-12-01T22:03:00Z,ASSET-LT-03,VEN-RIVET,Apron light dims,Observed at half output.
+DESK_CSV,RD-104,2,2026-12-01T22:03:00Z,ASSET-LT-03,VEN-RIVET,Apron light goes dark,Observed at full output.
+DESK_CSV,RD-105,1,2026-12-01T22:04:00Z,ASSET-MIC-02,VEN-ORBIT,Microphone crackles,"Swapped cable.
+Crackle persisted."
+DESK_CSV,RD-105,2,2026-12-01T22:04:00Z,ASSET-MIC-02,,Microphone crackles,
+DESK_CSV,RD-106,1

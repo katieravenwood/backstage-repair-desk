@@ -9,10 +9,11 @@ The project demonstrates Snowflake SQL and ELT, intake quality and review, and a
 - [Requirements](docs/requirements.md) — MVP scope and acceptance criteria
 - [Intake contract](docs/intake-contract.md) — CSV format, validation, and revision rules
 - [Intake data model](docs/intake-model.md) — lineage from a submitted row to an accepted incident
+- [Synthetic intake fixtures](fixtures/intake/README.md) — example batches and expected review outcomes
 - [Roadmap and future features](docs/roadmap.md) — dated development targets, dependencies, and deferred work
 - [Changelog](CHANGELOG.md) — changes actually delivered
 
-**Current status:** The intake contract and logical data model are defined. No runnable app or deployment yet.
+**Current status:** The intake design and synthetic fixtures are ready. Run the offline fixture check with `python -m unittest discover -s tests -v`. No Snowflake pipeline, runnable app, or deployment yet.
 
 ## Planned demo
 

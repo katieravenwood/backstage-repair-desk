@@ -1,0 +1,78 @@
+[
+  {
+    "run": "mixed intake",
+    "file": "01-mixed.csv",
+    "rows": [
+      "NEW_PENDING",
+      "DUPLICATE_IN_BATCH",
+      "REQUIRED_FIELD:asset_code",
+      "UNKNOWN_ASSET:asset_code|UNKNOWN_VENUE:venue_code",
+      "STALE_IN_BATCH",
+      "BATCH_CONFLICT",
+      "BATCH_CONFLICT",
+      "NEW_PENDING",
+      "REQUIRED_FIELD:venue_code",
+      "WRONG_COLUMN_COUNT"
+    ],
+    "accept_rows": [1, 6, 8],
+    "accepted_versions": {"RD-101": [1, 1], "RD-104": [2, 1], "RD-105": [1, 1]},
+    "open_candidates": 0
+  },
+  {
+    "run": "higher revision correction",
+    "file": "02-correction.csv",
+    "rows": ["CORRECTION_PENDING", "REPLAY", "INVALID_REPORTED_AT:reported_at_utc"],
+    "accept_rows": [1],
+    "accepted_versions": {"RD-101": [2, 2], "RD-104": [2, 1], "RD-105": [1, 1]},
+    "open_candidates": 0
+  },
+  {
+    "run": "exact file replay",
+    "file": "02-correction.csv",
+    "rows": ["REPLAY", "REPLAY", "INVALID_REPORTED_AT:reported_at_utc"],
+    "accept_rows": [],
+    "accepted_versions": {"RD-101": [2, 2], "RD-104": [2, 1], "RD-105": [1, 1]},
+    "open_candidates": 0
+  },
+  {
+    "run": "same revision and stale revision",
+    "file": "03-late-conflict.csv",
+    "rows": ["REVISION_CONFLICT", "STALE_REVISION"],
+    "accept_rows": [1],
+    "accepted_versions": {"RD-101": [2, 3], "RD-104": [2, 1], "RD-105": [1, 1]},
+    "open_candidates": 0
+  },
+  {
+    "run": "previously resolved payloads",
+    "file": "04-prior-payloads.csv",
+    "rows": ["SUPERSEDED_PAYLOAD", "KEPT_CURRENT"],
+    "accept_rows": [],
+    "accepted_versions": {"RD-101": [2, 3], "RD-104": [2, 1], "RD-105": [1, 1]},
+    "open_candidates": 0
+  },
+  {
+    "run": "rejected file",
+    "file": "05-invalid-header.csv",
+    "file_error": "INVALID_HEADER",
+    "rows": [],
+    "accept_rows": [],
+    "accepted_versions": {"RD-101": [2, 3], "RD-104": [2, 1], "RD-105": [1, 1]},
+    "open_candidates": 0
+  },
+  {
+    "run": "unresolved new case",
+    "file": "06-awaiting-review.csv",
+    "rows": ["NEW_PENDING"],
+    "accept_rows": [],
+    "accepted_versions": {"RD-101": [2, 3], "RD-104": [2, 1], "RD-105": [1, 1]},
+    "open_candidates": 1
+  },
+  {
+    "run": "replay before review",
+    "file": "06-awaiting-review.csv",
+    "rows": ["PENDING_REPLAY"],
+    "accept_rows": [],
+    "accepted_versions": {"RD-101": [2, 3], "RD-104": [2, 1], "RD-105": [1, 1]},
+    "open_candidates": 1
+  }
+]

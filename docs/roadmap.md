@@ -12,6 +12,8 @@ These are target windows, not release promises. Land reviewable changes as they 
 | Jan 4–8 | Work orders and report | `feat: link work orders and category follow-ups`, `feat: report open repairs by venue` | End-to-end workflow and reconciled reporting (BRD-05–08) |
 | Jan 11–15 | Verification and portfolio preview | `test: verify end-to-end demo scenarios`, `docs: publish reproducible walkthrough` | Test results by environment, setup/reset instructions, walkthrough, optional preview tag once criteria pass (BRD-09) |
 
+The intake design and fixture milestone was completed on Dec 4. See the [intake contract](intake-contract.md), [logical model](intake-model.md), and [synthetic fixture runs](../fixtures/intake/README.md). BRD-01–04 still require pipeline implementation and Snowflake evidence.
+
 ## Future feature implementation list
 
 | Feature | Possible first slice | Revisit when |
