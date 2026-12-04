@@ -7,10 +7,12 @@ The project demonstrates Snowflake SQL and ELT, intake quality and review, and a
 ## Start here
 
 - [Requirements](docs/requirements.md) — MVP scope and acceptance criteria
+- [Intake contract](docs/intake-contract.md) — CSV format, validation, and revision rules
+- [Intake data model](docs/intake-model.md) — lineage from a submitted row to an accepted incident
 - [Roadmap and future features](docs/roadmap.md) — dated development targets, dependencies, and deferred work
 - [Changelog](CHANGELOG.md) — changes actually delivered
 
-**Current status:** Planning baseline only. No runnable app, deployment, or test results yet.
+**Current status:** The intake contract and logical data model are defined. No runnable app or deployment yet.
 
 ## Planned demo
 

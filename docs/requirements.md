@@ -30,7 +30,7 @@ These are workflow personas, not a claim that the MVP implements authentication 
 
 Raw preserves submitted content and provenance. Staging parses rows, checks references, and classifies exceptions. Curated contains accepted incidents, assets, venues, and work orders. Streamlit makes exceptions and work orders usable by a crew. Reporting reads curated data.
 
-The intake contract will settle the exact source record identity, revision precedence, and validation codes before SQL implementation. The review design will show the submitted and existing values together before someone accepts a conflicting correction.
+The [intake contract](intake-contract.md) defines source identity, revision precedence, and validation codes. The [logical model](intake-model.md) describes the review and acceptance records. The review design will show the submitted and existing values together before someone accepts a conflicting correction.
 
 ## Scope boundaries
 
